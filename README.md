@@ -28,7 +28,7 @@ Direct link: <https://github.com/Haider328462/nocturne-downloads/releases/latest
 
 **Requirements:** Windows 10 or 11, 64-bit.
 
-1. On your Windows PC, click the button below to download **`Nocturne-Setup-2.2.1.exe`**.
+1. On your Windows PC, click the button below to download **`Nocturne-Setup-2.2.2.exe`**.
 2. Run the downloaded file. If Windows SmartScreen shows a warning because the
    app is not code-signed, click **More info → Run anyway**. No administrator
    rights are needed — the installer installs for your user account only.
@@ -38,9 +38,9 @@ Direct link: <https://github.com/Haider328462/nocturne-downloads/releases/latest
 4. Launch **Nocturne** from the shortcut. Everything it needs (including the
    local TMDB/AniList proxy and the Vidy player) is bundled — no Python required.
 
-[![Download Windows Installer](https://img.shields.io/badge/Download-Nocturne--Setup--2.2.1.exe-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Haider328462/nocturne-downloads/releases/latest/download/Nocturne-Setup-2.2.1.exe)
+[![Download Windows Installer](https://img.shields.io/badge/Download-Nocturne--Setup--2.2.2.exe-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Haider328462/nocturne-downloads/releases/latest/download/Nocturne-Setup-2.2.2.exe)
 
-Direct link: <https://github.com/Haider328462/nocturne-downloads/releases/latest/download/Nocturne-Setup-2.2.1.exe>
+Direct link: <https://github.com/Haider328462/nocturne-downloads/releases/latest/download/Nocturne-Setup-2.2.2.exe>
 
 #### Portable option (no installation)
 
